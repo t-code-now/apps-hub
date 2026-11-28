@@ -19,5 +19,19 @@
     "url": "https://t-code-now.github.io/trainandfit-app/",
     "description": "אימוני כושר ומעקב התקדמות",
     "color": "#ea580c"
+  },
+  {
+    "name": "מילה טובה - דבר גדול!",
+    "icon": "💬",
+    "url": "https://t-code-now.github.io/mila_tova/",
+    "description": "אפליקציה לחיזוק השיח החיובי – מילה טובה עושה דבר גדול",
+    "color": "#db2777"
+  },
+  {
+    "name": "Code-IoT",
+    "icon": "🤖",
+    "url": "https://code-iot.onrender.com/",
+    "description": "אפליקציה ללימוד תכנות ו-IoT",
+    "color": "#0891b2"
   }
 ]
